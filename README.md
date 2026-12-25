@@ -2,14 +2,6 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/sufsufbro/sufsufbro/main/assets/banner-v3.png" alt="sufsufbro" />
 
-<br/><br/>
-
-<p>
-  <img src="https://img.shields.io/badge/F1-MV%20on%20top-ff1e00?style=for-the-badge&labelColor=0600ef" alt="F1 MV on top" />
-  <img src="https://img.shields.io/badge/age-13-00b4d8?style=for-the-badge&labelColor=005f73" alt="Age 13" />
-  <img src="https://img.shields.io/badge/codeavour%207.0%20egypt-1st-2ec4b6?style=for-the-badge&labelColor=005f73" alt="Codeavour 7.0 Egypt 1st" />
-</p>
-
 </div>
 
 ---
