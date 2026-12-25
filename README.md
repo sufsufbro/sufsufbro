@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/banner-v2.png" alt="sufsufbro" />
+<img width="100%" src="https://raw.githubusercontent.com/sufsufbro/sufsufbro/main/assets/banner-v2.png" alt="sufsufbro" />
 
 <br/><br/>
 
@@ -56,6 +56,6 @@ won **1st place at codeavour 7.0 national egypt**. still cant believe it tbh.
 
 <br/><br/>
 
-<img width="100%" src="./assets/footer.png" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/sufsufbro/sufsufbro/main/assets/footer.png" alt="" />
 
 </div>
