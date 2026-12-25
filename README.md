@@ -1,84 +1,78 @@
 <div align="center">
 
-<!-- Frutiger Aero Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0066cc,35:00b4d8,70:2ec4b6,100:52d681&height=210&section=header&text=Sufusf&fontSize=76&fontColor=ffffff&fontAlignY=38&desc=Student%20%E2%80%A2%20Aspiring%20EE%20%E2%80%A2%20Codeavour%207.0%20Egypt%201st%20Place&descSize=18&descAlignY=63&animation=fadeIn" alt="Sufusf Frutiger Aero Header" />
+<!-- Custom animated Frutiger Aero SVG header (clear skies, tropical fish, bubbles & zooming car!) -->
+<img width="100%" src="./assets/header.svg" alt="sufsufbro — Frutiger Aero header with clear skies, swimming fish, floating bubbles, and a zooming car" />
 
 <p>
-  <img src="https://img.shields.io/badge/Codeavour%207.0%20National%20Egypt-1st%20Place%20Winner-2ec4b6?style=for-the-badge&labelColor=005f73" alt="Codeavour 7.0 National Egypt 1st Place Winner" />
-  <img src="https://img.shields.io/badge/Track-Aspiring%20Electrical%20Engineer-0096c7?style=for-the-badge&labelColor=023e8a" alt="Aspiring Electrical Engineer" />
-  <img src="https://img.shields.io/badge/Specialty-Hardware%20%26%20Tinkering-43c59e?style=for-the-badge&labelColor=007f5f" alt="Hardware and Tinkering" />
+  <img src="https://img.shields.io/badge/age-13-00b4d8?style=for-the-badge&labelColor=005f73" alt="Age 13" />
+  <img src="https://img.shields.io/badge/Codeavour%207.0%20Egypt-1st%20Place%20%F0%9F%8F%86-2ec4b6?style=for-the-badge&labelColor=005f73" alt="Codeavour 7.0 Egypt 1st Place" />
+  <img src="https://img.shields.io/badge/vibe-frutiger%20aero%20%F0%9F%90%A0-43c59e?style=for-the-badge&labelColor=007f5f" alt="Frutiger Aero" />
+  <img src="https://img.shields.io/badge/cars-vroom%20vroom%20%F0%9F%8F%8E%EF%B8%8F-ff4d6d?style=for-the-badge&labelColor=9e0059" alt="Car guy" />
 </p>
 
 </div>
 
----
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-### Hey, I'm **Sufusf** 👋
+### yo, welcome to my corner of the web 🐠☁️
 
-> Student, aspiring **Electrical Engineer**, and **Codeavour 7.0 National Egypt 1st Place Winner**.
->
-> *Jack of all trades, master of none — though arguably pretty good once wires and hardware are involved.*
+i'm **Sufusf** — a **13-year-old** student, wanna-be **Electrical Engineer**, and certified professional *breaker-of-things-until-they-magically-work*.
 
-- ⚡ Drawn to **electrical engineering, hardware builds, and making physical things come alive**
-- 💻 Also build **full-stack web & desktop apps** when software is the right tool for the job
-- 🏆 **1st Place — Codeavour 7.0 National Egypt**
-- 💧 Big fan of bright, glassy, optimistic **Frutiger Aero** energy
+- 🏆 somehow pulled off **1st Place at Codeavour 7.0 National Egypt** (still hyped ngl)
+- ⚡ **hardware > everything** — if it has wires, motors, batteries, or smells slightly like hot solder, i'm in
+- 🏎️ **huge car nerd** — fast cars, engines, steering wheels, all of it. vroom vroom.
+- 🧠 **jack of all trades, master of none** (except maybe accidentally shorting the 5V rail)
+- 💧 obsessed with **Frutiger Aero** — clear skies, glowing bubbles, tropical fish, glossy green hills, peak 2007 energy
 
----
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-### Tech & Toolbox
+### stuff i mess around with 🛠️
 
 <div align="center">
-
-**Hardware & Systems**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-0077b6?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Electronics](https://img.shields.io/badge/Electronics-2ec4b6?style=for-the-badge&logo=arduino&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0096c7?style=for-the-badge&logo=windows&logoColor=white)
-![Git](https://img.shields.io/badge/Git-00b4d8?style=for-the-badge&logo=git&logoColor=white)
-
-**Apps, Web & Data**
-
+![Electronics](https://img.shields.io/badge/Hardware%20%26%20Wires-2ec4b6?style=for-the-badge&logo=arduino&logoColor=white)
+![Python](https://img.shields.io/badge/Python-00a8e8?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0077b6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-00a8e8?style=for-the-badge&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-2ec4b6?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-00b4d8?style=for-the-badge&logo=javascript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23%20%2F%20.NET-0096c7?style=for-the-badge&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-00b4d8?style=for-the-badge&logo=react&logoColor=white)
+![React](https://img.shields.io/badge/React-43c59e?style=for-the-badge&logo=react&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-38b000?style=for-the-badge&logo=bun&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0077b6?style=for-the-badge&logo=postgresql&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-43c59e?style=for-the-badge&logo=caddy&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-2ec4b6?style=for-the-badge&logo=caddy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0096c7?style=for-the-badge&logo=git&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-00b4d8?style=for-the-badge&logo=windows&logoColor=white)
 
 </div>
 
----
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-### Highlights & Featured Projects
+### cool things i built (that didn't catch fire) 🔥
 
-| Project | What it is | Status |
+| Project | The lore | Status |
 | :--- | :--- | :--- |
-| **🏆 Codeavour 7.0 National Egypt** | **1st Place Winner** — national competition-winning build | Award Winner |
-| **🦷 DreamDental** | Full-stack dental clinic management desktop & web app with local HTTPS (Caddy), PostgreSQL, React, Bun, and C#/.NET launchers | Active (Private) |
-| **📦 [dreamdental-releases-ota](https://github.com/sufsufbro/dreamdental-releases-ota)** | Public OTA release manifests & update distribution repo for DreamDental | Public |
+| **🏆 Codeavour 7.0 National Egypt** | **1st Place Winner!** national champ energy baby | won it ✨ |
+| **🦷 DreamDental** | full-stack dental clinic desktop + web app with local HTTPS (Caddy), PostgreSQL, React, Bun & C#/.NET launchers | active (private) |
+| **📦 [dreamdental-releases-ota](https://github.com/sufsufbro/dreamdental-releases-ota)** | public OTA update manifests & releases for DreamDental | public |
 
----
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-### GitHub Stats
+### actual working github stats 📊
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sufsufbro&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0a1929&title_color=48cae4&icon_color=52d681&text_color=e0f7ff" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sufsufbro&show_icons=true&hide_border=true&include_all_commits=true&bg_color=eaf8ff&title_color=0077b6&icon_color=00a896&text_color=023047" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sufsufbro&show_icons=true&hide_border=true&include_all_commits=true&bg_color=eaf8ff&title_color=0077b6&icon_color=00a896&text_color=023047" alt="sufsufbro GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sufsufbro&theme=algolia" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sufsufbro&theme=transparent" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sufsufbro&theme=algolia" alt="sufsufbro GitHub Contribution Summary" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sufsufbro&layout=compact&hide_border=true&bg_color=0a1929&title_color=48cae4&text_color=e0f7ff" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sufsufbro&layout=compact&hide_border=true&bg_color=eaf8ff&title_color=0077b6&text_color=023047" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sufsufbro&layout=compact&hide_border=true&bg_color=eaf8ff&title_color=0077b6&text_color=023047" alt="sufsufbro Top Languages" />
-</picture>
+<br/>
+
+<sub>*(most of my actual code & hardware repos are private, which is why the old "top languages" card was literally blank lol)*</sub>
 
 </div>
 
-<!-- Frutiger Aero Wave Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:52d681,35:2ec4b6,70:00b4d8,100:0066cc&height=110&section=footer" alt="Frutiger Aero Footer" />
+<br/>
+
+<img width="100%" src="./assets/footer.svg" alt="thanks for swimming by — vroom vroom" />

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 34" width="880" height="34" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0077d8" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00b4d8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#52d681" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#00b4d8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0077d8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="b" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#7ce8ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.75"/>
+    </radialGradient>
+  </defs>
+  <rect x="20" y="15" width="840" height="4" rx="2" fill="url(#divGrad)"/>
+  <circle cx="385" cy="17" r="6" fill="url(#b)" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="440" cy="17" r="9" fill="url(#b)" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="495" cy="17" r="6" fill="url(#b)" stroke="#ffffff" stroke-width="0.8"/>
+</svg>
