@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/banner.png" alt="sufsufbro" />
+<img width="100%" src="./assets/banner-v2.png" alt="sufsufbro" />
 
 <br/><br/>
 
