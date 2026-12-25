@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/sufsufbro/sufsufbro/main/assets/banner-v2.png" alt="sufsufbro" />
+<img width="100%" src="https://raw.githubusercontent.com/sufsufbro/sufsufbro/main/assets/banner-v3.png" alt="sufsufbro" />
 
 <br/><br/>
 
